@@ -2,11 +2,11 @@
 
 **Distributed Systems · Cloud & DevOps · Observability**
 
-NYC Metropolitan Area · Senior Software Engineer · 8 Years 3 Months experience
+NYC Metropolitan Area · Senior Software Engineer · 8 Years 6 Months experience
 
 ## Summary
 
-Senior software engineer building distributed systems from consumer scale to regulated medical devices. At Shopee, built real-time multiplayer game services sustaining 10,000+ peak RPS and 200,000+ daily players, with scheduled Locust load testing, and let 5 international teams redeploy on GCP without hard-coded configurations. At CooperSurgical, cut RFID data-transition time by 90% with caching and gRPC streaming, designed device observability from Envoy traffic logs and spans to error traces, and led a team of 5.
+Senior software engineer building distributed systems from consumer scale to regulated medical devices. At Shopee, built real-time multiplayer game services sustaining 10,000+ peak RPS and 200,000+ daily players, with scheduled Locust load testing, and let 5 international teams redeploy on GCP without hard-coded configurations. At CooperSurgical, cut RFID data-transition time by 90% with caching and gRPC streaming, designed device provisioning from offline manufacturing lines to clinics (cloud service secrets, TPM-generated key pairs, and Ethernet and SSH port hardening) and device observability from Envoy traffic logs and spans to error traces, and led a team of 5.
 
 ## Projects
 
